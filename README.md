@@ -11,5 +11,4 @@ Infraestructura web en tres capas montada desde cero en VMware con Rocky Linux, 
 
 **Herramientas:** Rocky Linux · Debian · Ubuntu · Windows Server · Active Directory · Microsoft 365 · Intune · VMware · Proxmox · Docker · Nginx · Ansible · Bash · Prometheus · Grafana
 
-[pedro-morales.es](https://pedro-morales.es) · [LinkedIn](https://www.linkedin.com/in/pedro-morales03/)
 
