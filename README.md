@@ -1,16 +1,15 @@
-## Hi there 👋
+### Pedro Morales González
 
-<!--
-**Piiter03/Piiter03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Técnico de Sistemas y Soporte N2 en Madrid.
 
-Here are some ideas to get you started:
+Trabajo con Windows, Linux, redes y telefonía IP. Ahora llevo soporte N2 y coordinación técnica en Carest Healthcare; antes estuve en la operación del mainframe del Banco de España (Indra/Minsait) y en el service desk y la administración N1 de Logicalis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Proyecto principal:** [lab-infra-web](https://github.com/Piiter03/lab-infra-web)
+Infraestructura web en tres capas montada desde cero en VMware con Rocky Linux, Debian y Ubuntu: proxy inverso Nginx con HTTPS, WordPress y MariaDB en Docker en máquinas separadas, DNS interno con dnsmasq, Prometheus y Grafana, firewall por nodo y automatización con Ansible y Vault.
+
+**Ahora mismo:** preparando la AZ-104 de Azure y montando un homelab con Proxmox.
+
+**Herramientas:** Rocky Linux · Debian · Ubuntu · Windows Server · Active Directory · Microsoft 365 · Intune · VMware · Proxmox · Docker · Nginx · Ansible · Bash · Prometheus · Grafana
+
+[pedro-morales.es](https://pedro-morales.es) · [LinkedIn](https://www.linkedin.com/in/pedro-morales03/)
+
